@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #ffe0b2);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#app {
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  background: rgba(255,255,255,0.95);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  position: relative;
+  z-index: 2;
+  animation: fadeIn 0.8s ease;
+}
+
+
+h1, h2 {
+  color: #4e342e;
+}
+
+button {
+  background: #4e342e;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #6d4c41;
+}
+
+input {
+  padding: 0.6rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #aaa;
+  width: 80%;
+  margin-top: 1rem;
+}
+
+.hidden { display: none; }
+
+#confetti-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.shake {
+  animation: shake 0.5s;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 10px 2px #8e44ad; /* magical purple glow */
+  border: 2px solid #9b59b6;
+  transition: box-shadow 0.3s, border 0.3s;
+}
+
+input.shake {
+  animation: shake 0.3s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
